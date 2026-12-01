@@ -1,5 +1,72 @@
 # Nicolás Girón
 
+**English below · Español: abrir el bloque siguiente**
+
+<details>
+<summary><strong>Español — Perfil y proyectos destacados</strong></summary>
+
+## Nicolás Girón
+
+**Ingeniero en Sistemas Informáticos (UAI) | Backend (.NET / C#), ingeniería de productos con IA (Python), datos y controles IT**
+
+Desarrollo sistemas backend transaccionales y flujos asistidos por IA con validación explícita, pruebas independientes y resultados trazables.
+Mis proyectos combinan APIs, integridad de datos SQL, automatización controlada e interfaces web y móviles.
+Mi experiencia como Auditor IT en EY (2023–2026) y analista de datos SQL freelance aporta una mirada centrada en permisos claros, evidencia confiable y arquitectura mantenible.
+
+**[Portfolio web](https://hironk11.github.io/portfolio-nicolas-giron/)** · [LinkedIn](https://www.linkedin.com/in/nicolas-giron11/) · [Email](mailto:nicolaseduardogiron@gmail.com)
+
+### Proyectos de ingeniería destacados
+
+#### [Portfolio profesional](https://github.com/HiroNk11/portfolio-nicolas-giron)
+
+Portfolio bilingüe EN/ES con React, TypeScript estricto, Vite y Tailwind CSS. Los CVs PDF de una página en inglés y español se generan desde contenido tipado compartido. **13 pruebas automatizadas** y cuatro auditorías axe WCAG A/AA en escritorio/móvil y ambos idiomas, sin infracciones detectadas. Son controles automatizados, no una certificación completa de accesibilidad.
+
+[Visitar el portfolio](https://hironk11.github.io/portfolio-nicolas-giron/) · [Evidencia de accesibilidad](https://github.com/HiroNk11/portfolio-nicolas-giron/blob/main/docs/browser-validation.json)
+
+#### [ComercioPedidos](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd)
+
+Gestión full-stack de pedidos e inventario con **.NET 10, EF Core, SQL Server, React TypeScript y Expo**.
+
+- JWT/OIDC, RBAC, validación de propiedad de recursos, RFC 7807 `ProblemDetails`, concurrencia optimista e historiales auditados de stock y pedidos.
+- Borradores de pedidos por lenguaje natural con validación determinística de catálogo/stock y alternativa local; la IA nunca crea pedidos ni modifica stock directamente. `Idempotency-Key` y webhooks outbox HMAC-SHA256 permiten orquestación con n8n.
+- Reportes operativos CSV/XLSX con protección contra fórmulas, Mercado Pago Checkout Pro con verificación HMAC-SHA256 y consulta inversa al proveedor, y comprobantes PDF no fiscales.
+
+Docker Compose reproducible con usuario SQL de ejecución limitado a lectura/escritura; `/health/live`, `/health/ready`, `X-Correlation-ID` y limitación de solicitudes con `429 ProblemDetails`.
+
+**189 pruebas backend xUnit + 25 pruebas del núcleo de los clientes**, documentadas en las [notas de verificación](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Las demostraciones públicas de pago son simuladas.
+
+#### [incident-triage-agent](https://github.com/HiroNk11/incident-triage-agent)
+
+MVP de agente IA en Python 3.11+ con OpenAI SDK, Pydantic y pytest. Edición restringida de archivos, verificación independiente con pruebas, presupuestos de tokens y registros JSON de auditoría con huellas SHA-256 antes y después.
+
+**28/28 pruebas en CI para cada versión de Python 3.11–3.13**. La evaluación offline determinística compara cinco incidentes con una referencia de un solo intento; el oráculo programado verifica el pipeline, no el rendimiento de reparación de un LLM. El sandbox de archivos no constituye aislamiento del sistema operativo.
+
+[Resultados de CI](https://github.com/HiroNk11/incident-triage-agent/actions/runs/46675084459) · [Evaluación offline](https://github.com/HiroNk11/incident-triage-agent/blob/main/docs/OFFLINE_BENCHMARK.md)
+
+#### [RentaEquipos](https://github.com/HiroNk11/RentaEquipos)
+
+API de alquiler de equipos y reservas transaccionales con **.NET 10, EF Core 10 y SQL Server**. Máquinas de estados, prevención de conflictos de disponibilidad, verificaciones transaccionales y validación explícita de dominio para reservas, retiros y devoluciones.
+
+#### [rbac-itgc-provisioning](https://github.com/HiroNk11/rbac-itgc-provisioning)
+
+Prototipo por capas en **.NET 10** para solicitudes de acceso ITGC y validación de segregación de funciones (SoD). Modelos de eventos inmutables, historial de auditoría enlazado mediante SHA-256 e ingreso idempotente de solicitudes.
+
+El almacenamiento es en memoria; esta etapa registra solicitudes y no aprovisiona cuentas. El encadenamiento por hash no convierte el almacenamiento en persistente ni resistente a toda manipulación.
+
+### Stack técnico principal
+
+| Área | Tecnologías y prácticas |
+| --- | --- |
+| **Backend y datos** | C#, .NET 8/10, ASP.NET Core Web API, Entity Framework Core, SQL Server, MySQL, T-SQL, REST / RFC 7807, xUnit |
+| **IA y automatización** | Python 3.11+, OpenAI SDK, Pydantic, alternativas determinísticas, uso restringido de herramientas, webhooks n8n / HMAC-SHA256, pytest |
+| **Frontend y móvil** | React, TypeScript, Vite, Tailwind CSS, React Native / Expo, Playwright, Vitest |
+| **Seguridad, auditoría y operaciones** | JWT / OIDC, RBAC, SoD, ITGC / ITAC, conceptos de controles ISO 27001, Docker, GitHub Actions CI |
+
+[Explorar todos los repositorios](https://github.com/HiroNk11?tab=repositories)
+
+</details>
+
+
 **Systems Engineer (UAI) | Backend (.NET / C#), AI Product Engineering (Python) & Data / IT Controls**
 
 I build transactional backend systems and AI-assisted workflows with explicit validation, independent testing and traceable results.
