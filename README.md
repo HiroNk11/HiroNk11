@@ -1,140 +1,56 @@
 # Nicolás Girón
 
-**Ingeniero en Sistemas Informáticos · Desarrollo de software y datos**
+**Systems Engineer (UAI) | Backend (.NET / C#), AI Product Engineering (Python) & Data / IT Controls**
 
-Construyo proyectos con **C#, .NET, SQL y Python**. Mi experiencia en **auditoría IT** complementa el desarrollo con una mirada sobre controles, riesgos tecnológicos y calidad de la información.
+I build transactional backend systems and AI-assisted workflows with explicit validation, independent testing and traceable results.
+My projects connect APIs, SQL data integrity, controlled automation and usable web/mobile interfaces.
+Previously an external IT auditor at EY and a freelance SQL data analyst, I bring a controls-focused approach to software: clear permissions, reliable evidence and maintainable architecture.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicolás_Girón-0A66C2?style=flat-square)](https://www.linkedin.com/in/nicolas-giron11/)
-[![Proyectos](https://img.shields.io/badge/GitHub-Ver_repositorios-181717?style=flat-square&logo=github)](https://github.com/HiroNk11?tab=repositories)
+**[Web Portfolio](https://hironk11.github.io/portfolio-nicolas-giron/)** · [LinkedIn](https://www.linkedin.com/in/nicolas-giron11/) · [Email](mailto:nicolaseduardogiron@gmail.com)
 
-<details>
-<summary>🇬🇧 Read in English</summary>
+## Featured Engineering Projects
 
-### About me
+### [Web Engineering Portfolio](https://github.com/HiroNk11/portfolio-nicolas-giron)
 
-I'm Nicolás Girón, a Computer Systems Engineer with IT audit experience and development projects using C#, .NET, SQL and Python.
+Bilingual EN/ES portfolio built with React, strict TypeScript, Vite and Tailwind CSS. One-page English/Spanish PDF resumes are generated from shared typed content. **13 automated tests**; four recorded axe WCAG A/AA audits across desktop/mobile and both languages found **zero violations**. These are automated checks, not a complete accessibility certification.
 
-I'm interested in maintainable applications, APIs, databases, automation and data processing. My audit background brings a perspective on technology controls, risks and information quality.
+[Visit the portfolio](https://hironk11.github.io/portfolio-nicolas-giron/) · [Accessibility evidence](https://github.com/HiroNk11/portfolio-nicolas-giron/blob/main/docs/browser-validation.json)
 
-I'm exploring opportunities in **software development, data and cybersecurity**.
+### [ComercioPedidos](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd)
 
-### Featured work
+Full-stack order and inventory management with **.NET 10, EF Core, SQL Server, React TypeScript and Expo**.
 
-| Project | Focus |
+- JWT/OIDC and RBAC, resource ownership checks, RFC 7807 `ProblemDetails`, optimistic concurrency and audited stock/order histories.
+- Natural-language order drafts with deterministic catalog/stock validation and local fallback; AI never creates orders or changes stock directly. `Idempotency-Key` and HMAC-SHA256 outbox webhooks support orchestration with n8n.
+- Formula-safe CSV/XLSX operational reports, Mercado Pago Checkout Pro with HMAC-SHA256 webhook verification and reverse-fetch, and non-fiscal PDF receipts.
+
+**177 backend xUnit tests + 25 client-core tests**, documented in the [verification notes](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Public payment demonstrations are simulated.
+
+### [incident-triage-agent](https://github.com/HiroNk11/incident-triage-agent)
+
+Python 3.11+ AI agent MVP using the OpenAI SDK, Pydantic and pytest. Restricted file edits, independent test verification, token budgets and JSON audit records with before/after SHA-256 fingerprints.
+
+**28/28 tests in CI on each of Python 3.11–3.13**. Deterministic offline evaluation covers five incidents against a single-shot baseline; the scripted oracle verifies the pipeline, not LLM repair performance. The file sandbox is not OS isolation.
+
+[CI results](https://github.com/HiroNk11/incident-triage-agent/actions/runs/46675084459) · [Offline benchmark](https://github.com/HiroNk11/incident-triage-agent/blob/main/docs/OFFLINE_BENCHMARK.md)
+
+### [RentaEquipos](https://github.com/HiroNk11/RentaEquipos)
+
+Equipment rental and transactional reservation API built with **.NET 10, EF Core 10 and SQL Server**. Equipment state machines, availability-conflict prevention, transactional reservation checks and explicit domain validation support booking, pickup and returns.
+
+### [rbac-itgc-provisioning](https://github.com/HiroNk11/rbac-itgc-provisioning)
+
+Layered **.NET 10** prototype for ITGC access-request workflows and Segregation of Duties (SoD) validation. Immutable event models, SHA-256 hash-linked audit history and idempotent request intake.
+
+Storage is in memory; this milestone records requests and does not provision accounts. Hash linking does not make the store tamper-proof or durable.
+
+## Core Technical Stack
+
+| Area | Technologies & practices |
 | --- | --- |
-| [BurgerPedidos](https://github.com/HiroNk11/BurgerPedidos) | Food ordering platform with Expo storefront, React business panel and .NET 10 API; public demo with simulated payments. |
-| [RentaEquipos](https://github.com/HiroNk11/RentaEquipos) | Equipment availability, reservations, pickup and returns with ASP.NET Core 10, EF Core, SQL Server and React. |
-| [ComercioPedidos](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd) | Retail management with ASP.NET Core, EF Core and SQL Server, shared by React web and React Native mobile clients. |
-| [RBAC / ITGC](https://github.com/HiroNk11/rbac-itgc-provisioning) | In-memory access request API with role conflict validation, idempotency and hash-linked audit events; provisioning is not implemented yet. |
-| [Appointment System](https://github.com/HiroNk11/Sistema-de-Turnos-) | Configurable scheduling and payments with SQL concurrency controls, role-based access and an optional HTTPS client/server mode. |
-| [Northgate Reconciliation](https://github.com/HiroNk11/northgate-reconciliation-nicolas-giron) | Python reconciliation exercise with automated tests and technical and executive documentation. |
+| **Backend & Data** | C#, .NET 8/10, ASP.NET Core Web API, Entity Framework Core, SQL Server, MySQL, T-SQL, REST / RFC 7807, xUnit |
+| **AI & Automation** | Python 3.11+, OpenAI SDK, Pydantic, deterministic fallbacks, restricted tool use, n8n webhooks / HMAC-SHA256, pytest |
+| **Frontend & Mobile** | React, TypeScript, Vite, Tailwind CSS, React Native / Expo, Playwright, Vitest |
+| **Security, Audit & Ops** | JWT / OIDC, RBAC, SoD, ITGC / ITAC, ISO 27001 control concepts, Docker, GitHub Actions CI |
 
-### Education
-
-- Computer Systems Engineering · Universidad Abierta Interamericana · 2023.
-- Systems Analyst · Intermediate qualification · 2022.
-- LAB .NET + Angular · NEORIS · April 2023.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/nicolas-giron11/)
-
-</details>
-
-## Sobre mí
-
-Soy Ingeniero en Sistemas Informáticos por la **Universidad Abierta Interamericana**. Me interesa desarrollar aplicaciones mantenibles, diseñar APIs y trabajar con bases de datos, automatización y procesamiento de información.
-
-Trabajo principalmente con aplicaciones de gestión: reservas, pagos, stock y pedidos. En este perfil comparto sus interfaces, instrucciones de ejecución y decisiones de implementación. Me interesan oportunidades de desarrollo de software y datos; mi experiencia en auditoría IT aporta contexto para trabajar con permisos, trazabilidad y validación de información.
-
-## Proyectos destacados
-
-### BurgerPedidos · Pedidos gastronómicos
-
-Plataforma con tienda web/móvil, panel del negocio y API para pedidos gastronómicos. Incluye una demo pública con carrito, promociones, seguimiento y pagos simulados.
-
-**Stack:** C# · .NET 10 · Entity Framework Core · SQL Server · React · React Native · Expo
-
-[Explorar BurgerPedidos →](https://github.com/HiroNk11/BurgerPedidos) · [Probar demo](https://burgerpedidos-demo.nicogiron09.chatgpt.site)
-
-### RentaEquipos · Alquiler de herramientas y equipos
-
-Gestión de inventario, clientes, disponibilidad por fechas, reservas, retiros y devoluciones. La API comprueba conflictos de reservas con transacciones y bloqueo por equipo.
-
-**Stack:** C# · ASP.NET Core 10 · Entity Framework Core 10 · SQL Server · React · TypeScript
-
-[Explorar RentaEquipos →](https://github.com/HiroNk11/RentaEquipos) · [Probar demo](https://nicolas-giron-rentaequipos-demo.nicogiron09.chatgpt.site/)
-
-### ComercioPedidos · Gestión de indumentaria
-
-Sistema de retail con una API compartida para una aplicación web y una aplicación móvil. Integra gestión de productos, clientes, pedidos y movimientos de stock.
-
-**Stack:** C# · ASP.NET Core · Entity Framework Core · SQL Server · React · TypeScript · React Native · Expo
-
-La web y la aplicación móvil consumen los mismos endpoints para operar sobre productos, clientes y pedidos.
-
-[Explorar ComercioPedidos →](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd) · [Probar demo](https://nicolas-giron-comerciopedidos-demo.nicogiron09.chatgpt.site/)
-
-### RBAC / ITGC · Solicitudes de acceso y auditoría
-
-Prototipo de API para registrar solicitudes de acceso, validar incompatibilidades de roles y conservar eventos de auditoría encadenados por hash. Incluye idempotencia y autenticación con API key.
-
-**Stack:** C# · .NET 10 · ASP.NET Core · Pruebas de dominio y HTTP
-
-El almacenamiento es en memoria y se pierde al reiniciar. Este hito registra solicitudes; todavía no ejecuta el aprovisionamiento de cuentas.
-
-[Explorar RBAC / ITGC →](https://github.com/HiroNk11/rbac-itgc-provisioning)
-
-### Sistema de Turnos · Agenda y reservas
-
-Aplicación configurable para consultorios y negocios de servicios. Integra profesionales, jornadas, calendario semanal, reservas, cobros parciales y confirmaciones por correo.
-
-**Stack:** C# · .NET 10 · Windows Forms · ADO.NET · SQL Server · API HTTPS
-
-Las reservas usan transacciones y bloqueo por profesional para evitar que dos operadores asignen el mismo horario. En el modo remoto, la conexión SQL permanece en el servidor.
-
-[Explorar Sistema de Turnos →](https://github.com/HiroNk11/Sistema-de-Turnos-) · [Probar demo web](https://nicolas-giron-sistema-turnos-demo.nicogiron09.chatgpt.site/)
-
-### Northgate Reconciliation · Conciliación de datos
-
-Ejercicio técnico de conciliación con un script en Python, registro de reclamos, resumen ejecutivo y pruebas automatizadas.
-
-**Enfoque:** Python · Conciliación · Validación de datos · Testing · Documentación
-
-[Explorar el proyecto →](https://github.com/HiroNk11/northgate-reconciliation-nicolas-giron)
-
-Las demos permiten recorrer las interfaces con datos ficticios. La demo web de Turnos es una adaptación del cliente Windows Forms; los requisitos y el alcance de cada aplicación están documentados en su repositorio.
-
-También podés explorar Body Sport Gym, Laboratorio .NET y las prácticas de Python en [Repositories](https://github.com/HiroNk11?tab=repositories).
-
-## Stack y áreas de trabajo
-
-Tecnologías utilizadas en mis proyectos y temas que continúo profundizando:
-
-| Área | Tecnologías y prácticas |
-| --- | --- |
-| Backend | C#, .NET, ASP.NET Core, APIs REST |
-| Persistencia | SQL Server, SQL, Entity Framework Core, ADO.NET |
-| Escritorio | Windows Forms, .NET Framework, .NET |
-| Web | React, TypeScript |
-| Mobile | React Native, Expo |
-| Datos y automatización | Python, procesamiento y conciliación de datos |
-| Diseño de software | POO, SOLID, MVC, arquitectura por capas, patrones de diseño |
-| Calidad y colaboración | Git, GitHub, pruebas automatizadas, documentación técnica |
-| Experiencia complementaria | Auditoría IT, controles y riesgos tecnológicos |
-
-## Formación
-
-**Universidad Abierta Interamericana · UAI**
-
-- Ingeniería en Sistemas Informáticos · 2023.
-- Analista de Sistemas · Título intermedio, 2022.
-
-**Formación complementaria**
-
-- LAB .NET + Angular · NEORIS · Abril de 2023.
-
-## Contacto
-
-Para conocer mi trayectoria profesional o conversar sobre oportunidades:
-
-**[Conectemos en LinkedIn](https://www.linkedin.com/in/nicolas-giron11/)**
-
+[Explore all repositories](https://github.com/HiroNk11?tab=repositories)
