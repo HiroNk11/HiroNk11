@@ -24,7 +24,9 @@ Full-stack order and inventory management with **.NET 10, EF Core, SQL Server, R
 - Natural-language order drafts with deterministic catalog/stock validation and local fallback; AI never creates orders or changes stock directly. `Idempotency-Key` and HMAC-SHA256 outbox webhooks support orchestration with n8n.
 - Formula-safe CSV/XLSX operational reports, Mercado Pago Checkout Pro with HMAC-SHA256 webhook verification and reverse-fetch, and non-fiscal PDF receipts.
 
-**177 backend xUnit tests + 25 client-core tests**, documented in the [verification notes](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Public payment demonstrations are simulated.
+Reproducible Docker Compose with a SQL runtime account restricted to reader/writer roles; `/health/live` and `/health/ready`, `X-Correlation-ID`, and rate limiting with `429 ProblemDetails`.
+
+**189 backend xUnit tests + 25 client-core tests**, documented in the [verification notes](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Public payment demonstrations are simulated.
 
 ### [incident-triage-agent](https://github.com/HiroNk11/incident-triage-agent)
 
