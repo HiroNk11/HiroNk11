@@ -4,7 +4,7 @@
 
 I build transactional backend systems and AI-assisted workflows with explicit validation, independent testing and traceable results.
 My projects connect APIs, SQL data integrity, controlled automation and usable web/mobile interfaces.
-Previously an external IT auditor at EY and a freelance SQL data analyst, I bring a controls-focused approach to software: clear permissions, reliable evidence and maintainable architecture.
+My experience as an IT Auditor at EY (2023–2026) and a freelance SQL data analyst informs my controls-focused approach to software: clear permissions, reliable evidence and maintainable architecture.
 
 **[Web Portfolio](https://hironk11.github.io/portfolio-nicolas-giron/)** · [LinkedIn](https://www.linkedin.com/in/nicolas-giron11/) · [Email](mailto:nicolaseduardogiron@gmail.com)
 
