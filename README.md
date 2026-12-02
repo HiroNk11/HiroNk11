@@ -33,15 +33,15 @@ Gestión full-stack de pedidos e inventario con **.NET 10, EF Core, SQL Server, 
 
 Docker Compose reproducible con usuario SQL de ejecución limitado a lectura/escritura; `/health/live`, `/health/ready`, `X-Correlation-ID` y limitación de solicitudes con `429 ProblemDetails`.
 
-**189 pruebas backend xUnit + 25 pruebas del núcleo de los clientes**, documentadas en las [notas de verificación](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Las demostraciones públicas de pago son simuladas.
+**209 pruebas backend xUnit + 25 pruebas del núcleo de los clientes**, documentadas en las [notas de verificación](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Las demostraciones públicas de pago son simuladas.
 
 #### [incident-triage-agent](https://github.com/HiroNk11/incident-triage-agent)
 
 MVP de agente IA en Python 3.11+ con OpenAI SDK, Pydantic y pytest. Edición restringida de archivos, verificación independiente con pruebas, presupuestos de tokens y registros JSON de auditoría con huellas SHA-256 antes y después.
 
-**28/28 pruebas en CI para cada versión de Python 3.11–3.13**. La evaluación offline determinística compara cinco incidentes con una referencia de un solo intento; el oráculo programado verifica el pipeline, no el rendimiento de reparación de un LLM. El sandbox de archivos no constituye aislamiento del sistema operativo.
+**35 tests en CI para cada versión de Python 3.11–3.13**. La evaluación offline determinística compara cinco incidentes con una referencia de un solo intento; el oráculo programado verifica el pipeline, no el rendimiento de reparación de un LLM. El sandbox de archivos no constituye aislamiento del sistema operativo.
 
-[Resultados de CI](https://github.com/HiroNk11/incident-triage-agent/actions/runs/46675084459) · [Evaluación offline](https://github.com/HiroNk11/incident-triage-agent/blob/main/docs/OFFLINE_BENCHMARK.md)
+[Resultados de CI](https://github.com/HiroNk11/incident-triage-agent/actions/runs/46782014695) · [Evaluación offline](https://github.com/HiroNk11/incident-triage-agent/blob/main/docs/OFFLINE_BENCHMARK.md)
 
 #### [RentaEquipos](https://github.com/HiroNk11/RentaEquipos)
 
@@ -93,15 +93,15 @@ Full-stack order and inventory management with **.NET 10, EF Core, SQL Server, R
 
 Reproducible Docker Compose with a SQL runtime account restricted to reader/writer roles; `/health/live` and `/health/ready`, `X-Correlation-ID`, and rate limiting with `429 ProblemDetails`.
 
-**189 backend xUnit tests + 25 client-core tests**, documented in the [verification notes](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Public payment demonstrations are simulated.
+**209 backend xUnit tests + 25 client-core tests**, documented in the [verification notes](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/blob/main/README.md). Public payment demonstrations are simulated.
 
 ### [incident-triage-agent](https://github.com/HiroNk11/incident-triage-agent)
 
 Python 3.11+ AI agent MVP using the OpenAI SDK, Pydantic and pytest. Restricted file edits, independent test verification, token budgets and JSON audit records with before/after SHA-256 fingerprints.
 
-**28/28 tests in CI on each of Python 3.11–3.13**. Deterministic offline evaluation covers five incidents against a single-shot baseline; the scripted oracle verifies the pipeline, not LLM repair performance. The file sandbox is not OS isolation.
+**35 CI tests on each of Python 3.11–3.13**. Deterministic offline evaluation covers five incidents against a single-shot baseline; the scripted oracle verifies the pipeline, not LLM repair performance. The file sandbox is not OS isolation.
 
-[CI results](https://github.com/HiroNk11/incident-triage-agent/actions/runs/46675084459) · [Offline benchmark](https://github.com/HiroNk11/incident-triage-agent/blob/main/docs/OFFLINE_BENCHMARK.md)
+[CI results](https://github.com/HiroNk11/incident-triage-agent/actions/runs/46782014695) · [Offline benchmark](https://github.com/HiroNk11/incident-triage-agent/blob/main/docs/OFFLINE_BENCHMARK.md)
 
 ### [RentaEquipos](https://github.com/HiroNk11/RentaEquipos)
 
