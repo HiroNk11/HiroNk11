@@ -47,6 +47,8 @@ MVP de agente IA en Python 3.11+ con OpenAI SDK, Pydantic y pytest. Edición res
 
 API de alquiler de equipos y reservas transaccionales con **.NET 10, EF Core 10 y SQL Server**. Máquinas de estados, prevención de conflictos de disponibilidad, verificaciones transaccionales y validación explícita de dominio para reservas, retiros y devoluciones.
 
+**16 tests unitarios + 29 pruebas Playwright** del frontend. [Demo interactiva](https://nicolas-giron-rentaequipos-demo.nicogiron09.chatgpt.site/) con datos ficticios en el navegador, sin backend ni pagos reales. [FinOps](https://github.com/HiroNk11/RentaEquipos/blob/main/FINOPS.md): consumo de proveedores $0 por defecto.
+
 #### [rbac-itgc-provisioning](https://github.com/HiroNk11/rbac-itgc-provisioning)
 
 Prototipo por capas en **.NET 10** para solicitudes de acceso ITGC y validación de segregación de funciones (SoD). Modelos de eventos inmutables, historial de auditoría enlazado mediante SHA-256 e ingreso idempotente de solicitudes.
@@ -106,6 +108,8 @@ Python 3.11+ AI agent MVP using the OpenAI SDK, Pydantic and pytest. Restricted 
 ### [RentaEquipos](https://github.com/HiroNk11/RentaEquipos)
 
 Equipment rental and transactional reservation API built with **.NET 10, EF Core 10 and SQL Server**. Equipment state machines, availability-conflict prevention, transactional reservation checks and explicit domain validation support booking, pickup and returns.
+
+**16 unit tests + 29 Playwright tests** for the frontend. [Interactive demo](https://nicolas-giron-rentaequipos-demo.nicogiron09.chatgpt.site/) with fictional browser data, no backend or real payments. [FinOps](https://github.com/HiroNk11/RentaEquipos/blob/main/FINOPS.md): $0 provider usage by default.
 
 ### [rbac-itgc-provisioning](https://github.com/HiroNk11/rbac-itgc-provisioning)
 
